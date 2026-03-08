@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Management System </title>
+    <!-- bootstrap css link file -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!-- css main style -->
+    <link rel="stylesheet" href="./css/main.css">
+    <!-- favicon link -->
+     <link rel="shortcut icon" href="./Assests/bank.jpg" type="image/x-icon">
+</head>
+
+<body>
+
+    <main id="login-form" class="d-flex align-items-center justify-content-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-11 col-sm-10 col-md-7 col-lg-5">
+
+                    <h2 class="text-center mb-4"><b>Banking Management System</b></h2>
+                    <hr>
+
+                    <form action="" class="border border-3 p-4 shadow-sm bg-light">
+                        <h3 class="text-center mb-4"><b>Creat Account</b></h3>
+
+                        <div class="form-group mb-3">
+                            <label for="Fullname" class="fw-bold small mb-1">Fullname:</label>
+                            <input type="text" class="form-control form-control-sm" id="Fullname">
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 form-group mb-3">
+                                <label for="National-ID" class="fw-bold small mb-1">National-ID:</label>
+                                <input type="number" class="form-control form-control-sm" id="National-ID">
+                            </div>
+                            <div class="col-md-6 form-group mb-3">
+                                <label for="Age" class="fw-bold small mb-1">Age:</label>
+                                <input type="number" class="form-control form-control-sm" id="Age">
+                            </div>
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label for="Account-type" class="fw-bold small mb-1">Account type:</label>
+                            <select class="form-select form-select-sm" id="Account-type">
+                                <option selected disabled>Choose Your Account type</option>
+                                <option value="1">Saving</option>
+                                <option value="2">Current</option>
+                                <option value="3">Business</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group mb-4">
+                            <label for="Intial-Deposit_Amount" class="fw-bold small mb-1">Initial Deposit
+                                Amount:</label>
+                            <input type="number" class="form-control form-control-sm" id="Intial-Deposit_Amount">
+                        </div>
+
+                        <button id="logbtn" class="btn btn-primary w-100 fw-bold">Login</button>
+                        <button id="cancel" class="btn btn-primary w-100 fw-bold my-3">cancel</button>
+
+                    </form>
+
+                    <div id="errMess" class="alert alert-danger p-2 mt-3 d-none small text-center">Sorry!! You must
+                        be 18 or older.</div>
+                    <div id="succMess" class="alert alert-success p-2 mt-3 d-none small text-center">Login
+                        Successfully</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+
+
+    <!-- bootstrap js link file -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <!-- js main style -->
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
